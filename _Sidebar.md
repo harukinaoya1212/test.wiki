@@ -1,1 +1,1 @@
-test
+[サイドバーを編集](https://github.com/ユーザーID/リポジトリ名/wiki/_Sidebar/_edit)
